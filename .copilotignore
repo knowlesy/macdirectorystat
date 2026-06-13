@@ -1,33 +1,29 @@
-# === SECRETS & CERTS (Keep out of source control) ===
-*.pem
-*.key
-*.crt
-*.cert
-*.pfx
-.env*
-secrets/
-certs/
+# Xcode
+.DS_Store
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserstate
+project.xcworkspace/
 
-# === PYTHON ===
-__pycache__/
-*.py[cod]
-*$py.class
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
+# Swift Package Manager
+.build/
+.swiftpm/
 
-# === POWERSHELL ===
-.ps1[^1]
-*.log
-*.clixml
+# CocoaPods
+Pods/
 
-# === HELM & ARGO ===
-# Ignore fetched dependencies (let helm dependency update fetch them)
-charts/
-*.tgz
-# Local user values files you don't want in git
-my-values.yaml
-.argocd-source-*.yaml
+# App artifacts
+*.app

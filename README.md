@@ -1,34 +1,22 @@
-# 🚀 Enterprise Project Template
+# MacDirectoryStat
 
-A production-ready repository blueprint optimized for **Python, PowerShell, Helm, and ArgoCD** environments. This template enforces strict code consistency, multi-layered security boundaries, and token-efficient AI guardrails.
+A lightning-fast, native macOS disk usage analyzer built entirely in Swift. Think of it as a sleek, modern, Mac version of WinDirStat!
 
----
+## Features
+- **Two-Pane Layout**: An intuitive Finder-like interface with a hierarchical directory tree on the left and folder contents on the right.
+- **High-Performance Scanning**: Leverages Swift Concurrency (`withThrowingTaskGroup`) for true parallel background scanning of your hard drive.
+- **Dynamic Updates**: Safely delete files or move them to the Trash directly from the app. Storage sizes update instantly across the entire directory tree without needing to rescan.
+- **Multi-Selection**: Use standard macOS keyboard shortcuts (`Cmd+Click`, `Shift+Click`, `Cmd+A`) to select and manage multiple files at once.
+- **Theming System**: Includes built-in support for multiple beautiful color palettes, including Catppuccin and Antigravity themes.
+- **Privacy First**: Fully local. No files are ever uploaded, read into memory, or transmitted. It simply scans your local filesystem's metadata to help you clear up storage space.
 
-## 🛠️ What's Inside This Template?
+## Installation & Running
+1. Clone this repository to your local machine.
+2. Open the project in Xcode (macOS 14+ required).
+3. OR run the following commands from your terminal:
+   ```bash
+   swift build
+   swift run
+   ```
 
-This boilerplate eliminates configuration drift by including pre-aligned environment controls right from day one:
-
-### 🔒 Unified Ignore & Context Guardrails
-*   **`.gitignore`** – Prevents tracking of OS junk, Python virtual environments, PowerShell serialization caches, local Helm dependencies (`charts/*.tgz`), and system metadata.
-*   **`.dockerignore`** – Carbon-copy of our Git exclusions to keep Docker container context streamlined, safe from leaking secrets, and incredibly fast to build.
-*   **`.copilotignore` & `.aignore`** – Aligned security and context boundaries. Stops GitHub Copilot, Gemini, Cursor, and other AI agents from processing sensitive certificates, environment secrets, and heavy build artifacts (saving context tokens).
-
-### 📐 Code Quality & Environment Sync
-*   **`.editorconfig`** – Hard-coded indentation rules directly inside your IDE workspace (strict 2-space rules for Kubernetes/Helm YAMLs; PEP-8 4-space rules for Python).
-*   **`.gitattributes`** – Automated safety net to enforce clean Unix-style (`LF`) line endings for Python/YAML and native Windows (`CRLF`) line endings for PowerShell scripts.
-
-### 🤖 Automation & Scaffolding
-*   **Folder Structure** – Placeholder folders equipped with `.gitkeep` directories ready for immediate codebase structuring (`/logs`, `/github`, `/scripts`).
-
----
-
-## 🚀 How to Use
-
-1. Click the green **"Use this template"** button at the top right of this page on GitHub.
-2. Select **"Create a new repository"**.
-3. Name your new project and start coding immediately with all guardrails already in place.
-
----
-
-## ⚠️ Guardrail Reminders
-Never bypass the security blocks. All certificates (`*.crt`, `*.pem`), credential stores (`*.pfx`), and environment arrays (`.env*`) are globally locked out of source control and AI scanning across **all** configuration layers in this repo.
+Enjoy your beautifully organized disk space!
